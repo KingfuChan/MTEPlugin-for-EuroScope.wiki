@@ -1,9 +1,49 @@
-# MTEPlugin Wiki
-
 Welcome to the MTEPlugin wiki!
 
+> [!WARNING]
+> This wiki is still under construction and for the coming version 3.4 only. Please do NOT use for now.
+
 > [!TIP]
-> The author doesn't like the pronunciation of M-TEP /ɛm tæp/.
-> MTEPlugin = M-T-E-Plugin. Say /ɛm-ti-i-pi/ instead.
+> The author doesn't like the pronunciation of M-TEP /ɛm tæp/. MTEPlugin = M-T-E-Plugin. Say /ɛm-ti-i-pi/ instead.
 
 This wiki is divided into different tag items categories. Use the menu on the right to navigate.
+
+## Formatting cues
+
++ **`Command to enter at the bottom of EuroScope`**
++ `Plugin settings file configuration`
++ *`EuroScope internal settings such as general settings and symbology settings`*
++ **Tag item types / functions and their display**
+
+## Glossary
+
++ General
+  + ES - EuroScope
+  + GS - Ground Speed
+  + VS - Vertical Speed
+  + SC - Similar Callsign
+  + MCL/AFL - Mode C Level = Actual Flight Level
+  + RFL/CFL - Requested / Cleared Flight Level
+  + KPH/KTS - Kilometer-Per-Hour / Knots
++ MTEP Specific
+  + MA - Customizable Altitude Menu
+  + TL - Transition Level
+  + TR - Tracked Recorder
+  + RC - Route Checker
+  + DS - Departure Sequence
+
+## Credits
+
+This plugin is originally designed for metric system, but should accomodate globally.
+
+Somehow this plugin is now included in the [offical sector files of VATPRC](https://www.vatprc.net/sector).
+
+Thanks for all the inspirations and assistance in this project. The following list doesn't represent order in any means.
+
++ [RudiZhang](https://github.com/RudiZhang)
++ [AaronZSAM101](https://github.com/AaronZSAM101)
++ [mic12130](https://github.com/mic12130)
++ [websterzh](https://github.com/websterzh)
++ [pierr3](https://github.com/pierr3)
++ [LeoChen98](https://github.com/LeoChen98)
++ [ZBAA-LucasF](https://github.com/ZBAA-LucasF)

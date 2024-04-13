@@ -21,9 +21,9 @@ Tag item function **Open unit settings popup menu** - sets ALT/GS units, toggles
 
 ---
 
-Enter **`F`** or **`M`** (case-insensitive) in [CFL/RFL functions](./Altitudes.md/#tag-item-functions) to change altitude unit individually.
+Enter **`F`** or **`M`** (case-insensitive) in [CFL/RFL functions](Altitudes.md) to change altitude unit individually.
 
-Hold ALT key down while calling any [CFL/RFL functions](./Altitudes.md/#tag-item-functions) to temporarily switch altitude unit.
+Hold ALT key down while calling any [CFL/RFL functions](Altitudes.md) to temporarily switch altitude unit.
 
 + Switch time is configured by `ALT/ToggleDura:`, by default 5 (seconds). Only positive values are accepted, others will disable the function.
 + Also functional for uncorrelated radar targets.

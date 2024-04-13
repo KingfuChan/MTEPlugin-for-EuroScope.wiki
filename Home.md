@@ -10,9 +10,12 @@ This wiki is divided into different tag items categories. Use the menu on the ri
 
 ## Formatting cues
 
-+ **`Command to enter at the bottom of EuroScope`**
-+ `Plugin settings file configuration`
-+ *`EuroScope internal settings such as general settings and symbology settings`*
++ **`.Command to enter at the bottom of EuroScope`**
+  + E.g. **`.MTEP FR24 ICAO`**
++ `Plugin settings file configuration`.
+  + E.g. `MTEPlugin:Color/RVSMIndicator:255:255:255`
++ *`EuroScope internal settings`*
+  + E.g. *`Symbology Settings->Datablock->Information`*
 + **Tag item types / functions and their display**
 
 ## Glossary

@@ -3,19 +3,16 @@ Welcome to the MTEPlugin wiki!
 > [!WARNING]
 > This wiki is still under construction and for the coming version 3.4 only. Please do NOT use for now.
 
-> [!TIP]
-> The author doesn't like the pronunciation of M-TEP /ɛm tæp/. MTEPlugin = M-T-E-Plugin. Say /ɛm-ti-i-pi/ instead.
-
 This wiki is divided into different tag items categories. Use the menu on the right to navigate.
 
 ## Formatting cues
 
 + **`Command line at the bottom of EuroScope, or popup edit entry`**
-  + E.g. **`.MTEP FR24 ICAO`**
+  + E.g., **`.MTEP FR24 ICAO`**
 + `Plugin settings file configuration`.
-  + E.g. `MTEPlugin:Color/RVSMIndicator:255:255:255`
+  + E.g., `MTEPlugin:Color/RVSMIndicator:255:255:255`
 + *`EuroScope internal settings`*
-  + E.g. *`Symbology Settings->Datablock->Information`*
+  + E.g., *`Symbology Settings->Datablock->Information`*
 + **Tag item types / functions and their display**
 
 ## Glossary
@@ -24,13 +21,14 @@ This wiki is divided into different tag items categories. Use the menu on the ri
   + ES - EuroScope
   + GS - Ground Speed
   + VS - Vertical Speed
+  + TL/TA - Transition Level/Altitude
   + SC - Similar Callsign
   + MCL/AFL - Mode C Level = Actual Flight Level
   + RFL/CFL - Requested / Cleared Flight Level
   + KPH/KTS - Kilometer-Per-Hour / Knots
 + MTEP Specific
   + MA - Customizable Altitude Menu
-  + TL - Transition Level
+  + TL - Transition Level (Module)
   + TR - Tracked Recorder
   + RC - Route Checker
   + DS - Departure Sequence
@@ -38,6 +36,9 @@ This wiki is divided into different tag items categories. Use the menu on the ri
 ## Credits
 
 This plugin is originally designed for metric system, but should accomodate globally.
+
+> [!TIP]
+> The author doesn't like the pronunciation of M-TEP /ɛm tæp/. MTEPlugin = M-T-E-Plugin. Say /ɛm-ti-i-pi/ instead.
 
 Somehow this plugin is now included in the [offical sector files of VATPRC](https://www.vatprc.net/sector).
 

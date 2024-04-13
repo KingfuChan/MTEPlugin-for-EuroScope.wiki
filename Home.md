@@ -10,7 +10,7 @@ This wiki is divided into different tag items categories. Use the menu on the ri
 
 ## Formatting cues
 
-+ **`.Command to enter at the bottom of EuroScope`**
++ **`Command line at the bottom of EuroScope, or popup edit entry`**
   + E.g. **`.MTEP FR24 ICAO`**
 + `Plugin settings file configuration`.
   + E.g. `MTEPlugin:Color/RVSMIndicator:255:255:255`

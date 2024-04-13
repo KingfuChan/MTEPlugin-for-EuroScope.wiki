@@ -2,7 +2,7 @@
 
 + **Actual altitude (m/ft)** - uses QNH/QFE altitude below transition level and STD altitude above. Also known as AFL (Actual Flight Levl) or MCL (Mode C level).
   + Allows custom number mapping if below transition level. See [below](#custom-number-map).
-  + Transition level and QFE settings can be customized. See [**TL**](Module->-Transition-Level.md).
+  + Transition level and QFE settings can be customized. See [**TL**](Module:-Transition-Level).
 + **Cleared flight level (m/FL)** - includes ILS or VA. Also known as CFL. Will match value in the following order.
   + 4-digit [Chinese metric RVSM levels](https://www.vatprc.net/rvsm), e.g., **0090** for 900m.
   + 3-digit flight levels, e.g., **320** for FL320.

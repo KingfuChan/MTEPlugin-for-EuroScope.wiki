@@ -1,6 +1,6 @@
 EuroScope native transition altitude cannot be separately applied to airports with different transition altitudes. This module allows such practice, and improves display logic. AFL originally use QNH altitudes when below transition altitude and use QNE altitudes when above transition altitude. This plugin considers transition level instead of transition altitude for better results. In addition, this module provides QFE altitudes on demand.
 
-### TL - CSV Configuration
+## CSV Configuration
 
 A CSV file is required for the customization, in the format below.
 
@@ -15,7 +15,7 @@ A CSV file is required for the customization, in the format below.
 + ***Ident*** is the ICAO identification for a single airport.
   + Use an asteroid **(\*)** for all undefined airports within sector file. Only ***TransLevel*** and ***Range*** in this line will be used.
   + Blank out this field to denote default transition level when no matching airport is found for radar targets. Only ***TransLevel*** in this line will be used.
-+ ***TransLevel*** only accepts Sxxx or Fxxx. E.g. S33 for 3300m, S60 for 6000m, F110 for FL110/11000ft. For a given airport with this field blanked, the module will instead use EuroScope native setting, *General Settings (in setting file) -> m_TransitionAltitude*.
++ ***TransLevel*** only accepts Sxxx or Fxxx. E.g. S33 for 3300m, S60 for 6000m, F110 for FL110/11000ft. For a given airport with this field blanked, the module will instead use EuroScope native setting, *`General Settings (inside file) -> m_TransitionAltitude`*.
 + ***Elevation*** is the airport elevation in feet. This will be redundant if QFE is not in use.
 + ***IsQFE*** denotes whether QFE is in use. Use 0 (by default) for QNH.
 + ***Range*** (in nautical miles) is used to set a range for QNH/QFE lateral boundary. If the value is greater than 0, the following ***Boundary*** entry will be ignored.
@@ -23,11 +23,11 @@ A CSV file is required for the customization, in the format below.
 
 CSV files with incorrect column names or not in the given order, will not be loaded. It's possible to cause unpredicted issues if any cells doesn't follow the rules above.
 
-It's recommended to fill in either ***Range*** or ***Boundary***. If an aircraft is outside of all lateral boundaries/radius, **Actual altitude (m)** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude. When using QFE, **Actual altitude (m)** and **Cleared flight level (m/FL)** will show in parentheses "**()**", and [custom number mapping](#other-command-line-features) won't apply.
+It's recommended to fill in either ***Range*** or ***Boundary***. If an aircraft is outside of all lateral boundaries/radius, **Actual altitude (m/ft)** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude. When using QFE, **Actual altitude (m/ft)** and **Cleared flight level (m/FL)** will show in parentheses "**()**", meanwhile [custom number mapping](Altitudes/#custom-number-map) won't apply.
 
-### TL - Command Line Functions
+## Command Line Functions
 
-+ **`.MTEP TL PATH`** - **`PATH`** should be replace by the CSV file path and file name. Rules for **Route Checker** also applies.
++ **`.MTEP TL RESET`** - resets TL and reads definitions in `TransLevelCSV:filename`.
 + **`.MTEP ICAO TL S/Fxxx`** - sets the transition level for airport **ICAO**. Use the same altitude format as the csv.
 + **`.MTEP ICAO QFE/QNH`** - sets QFE or QNH for the airport.
 + **`.MTEP ICAO R xx`** - sets the range (in nautical miles) for the airport.

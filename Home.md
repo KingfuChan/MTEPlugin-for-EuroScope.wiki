@@ -40,7 +40,7 @@ This plugin is originally designed for metric system, but should accomodate glob
 > [!TIP]
 > The author doesn't like the pronunciation of M-TEP /ɛm tæp/. MTEPlugin = M-T-E-Plugin. Say /ɛm-ti-i-pi/ instead.
 
-Somehow this plugin is now included in the [offical sector files of VATPRC](https://www.vatprc.net/sector).
+Somehow this plugin is now included in [VATPRC-Standard-Topsky-Sector-Pack](https://www.vatprc.net/sector).
 
 Thanks for all the inspirations and assistance in this project. The following list doesn't represent order in any means.
 

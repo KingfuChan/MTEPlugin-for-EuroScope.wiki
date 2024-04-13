@@ -26,9 +26,10 @@ Hold ALT key down while calling any of the following functions to temporarily sw
 
 ## Custom Number Map
 
-Customizes number mapping to replace corresponding 0-9 characters, which will be used in **Actual altitude (m)** below transition level.
+Substitute 0-9 with new mapping for **Actual altitude (m)** below transition level.
 
 Configure through `CustomNumber0-9:`. Must be 10 ASCII charaters to make it work.
 
 > [!TIP]
 > Use with custom font, e.g., number underscores.
+> ![Custom Number Map](/images/custom_number_map.jpg)

@@ -1,11 +1,11 @@
 # Table of Contents
 
 * [Home](Home)
-* [Altitudes](Altitudes)
-* [Ground Speed](Ground-Speed)
-* [Vertical Speed](Vertical-Speed)
-* [Units](Units)
+* [Altitudes](categories/Altitudes)
+* [Ground Speed](categories/Ground-Speed)
+* [Vertical Speed](categories/Vertical-Speed)
+* [Units](categories/Units)
 * MTEP Modules
-  * [Transition Level](Module:-Transition-Level)
+  * [Transition Level](module/Transition-Level)
 * Plugin Settings File
 * Other Command Line Functions

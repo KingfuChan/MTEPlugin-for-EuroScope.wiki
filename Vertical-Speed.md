@@ -5,7 +5,7 @@
   + Can be rounded into multiple of X, configured by `VS/Rounding:X`, by default 1 (no rounding). E.g., when X=50, 1224=>1200, 1226=>1250.
   + Has 3 modes, configured by `VS/Mode:`. -1 - auto (default), 0 - hide, 1 - show.
   + When mode is auto, VS will only be displayed when it reaches a threshold. The threshold is configured by `VS/Threshold:`, by default 100.
-  + When mode is not auto, show or hide VS by [**Toggle vertical speed display**](#tag-item-functions) or [**Open unit settings popup menu**](Units.md/#change-individual-unit).
+  + When mode is not auto, show or hide VS by [**Toggle vertical speed display**](#tag-item-functions) or [**Open unit settings popup menu**](./Units.md/#change-individual-unit).
 + **Climb/Descend/Level indicator** - combination of climb (**^**), descent (**|**), leveled flight (**>**) indicator.
   + Threshold is also configured by `VS/Threshold:`.
 

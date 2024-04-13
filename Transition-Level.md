@@ -4,6 +4,9 @@ EuroScope native transition altitude cannot be separately applied to airports wi
 
 A CSV file is required for the customization, in the format below.
 
+> [!IMPORTANT]
+> CSV files with incorrect column names or not in the given order, will not be loaded. It's possible to cause unpredicted issues if any cell doesn't follow the rules.
+
 | Ident | TransLevel | Elevation | IsQFE | Range |               Boundary               |
 | :---: | :--------: | :-------: | :---: | :---: | :----------------------------------: |
 | ZGSZ  |    S33     |    13     |   0   |       | 112.7/21.0 112.5/21.9 112.5/22.2 ... |
@@ -21,9 +24,12 @@ A CSV file is required for the customization, in the format below.
 + ***Range*** (in nautical miles) is used to set a range for QNH/QFE lateral boundary. If the value is greater than 0, the following ***Boundary*** entry will be ignored.
 + ***Boundary*** should be a list of coordinates delineating QNH/QFE lateral boundary. Longitude/latitude values are in decimals (supports more digits for better precision); use space as seperator.
 
-CSV files with incorrect column names or not in the given order, will not be loaded. It's possible to cause unpredicted issues if any cells doesn't follow the rules above.
-
-It's recommended to fill in either ***Range*** or ***Boundary***. If an aircraft is outside of all lateral boundaries/radius, **Actual altitude (m/ft)** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude. When using QFE, **Actual altitude (m/ft)** and **Cleared flight level (m/FL)** will show in parentheses "**()**", meanwhile [custom number mapping](Altitudes/#custom-number-map) won't apply.
+> [!NOTE]
+> It's recommended to fill in either ***Range*** or ***Boundary***.
+>
+> If an aircraft is outside of all lateral boundaries/radius, **Actual altitude (m/ft)** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude.
+>
+> When using QFE, **Actual altitude (m/ft)** and **Cleared flight level (m/FL)** will show in parentheses "**()**", meanwhile [custom number mapping](Altitudes/#custom-number-map) won't apply.
 
 ## Command Line Functions
 
@@ -37,4 +43,5 @@ It's recommended to fill in either ***Range*** or ***Boundary***. If an aircraft
   + **`2`** all CFL changes will be amended.
   + This feature will automatically convert elevation (QFE) to altitude (QNH), by adding the elevation of airport to EuroScope internal cleared altitude. This helps eliminate CLAM warnings for airports at higher altitudes, but will cause discrepancy between **Cleared flight level (m/FL)** and all other native item types (e.g. Matias).
 
-All customizations for single airport through command line functions won't be saved to the csv file.
+> [!NOTE]
+> All customizations for single airport through command line functions won't be saved to the csv file.

@@ -1,0 +1,37 @@
+## TSV Configuration
+
+A TSV (tab-separated-value) file is required for customization.
+
+> [!IMPORTANT]
+> TSV files don't contain the header below.
+>
+> Empty cells are accepted.
+
+| Altitude | Metric | Imperial | Metric (Alternative) | Imperial (Alternative) |
+| :------: | :----: | :------: | :------------------: | :--------------------: |
+|    0     |  ----  |   ----   |                      |                        |
+|    2     |   VA   |    VA    |                      |                        |
+|    1     |  ILS   |   ILS    |                      |                        |
+|    3     |  [  ]  |    []    |                      |                        |
+|   2000   |  0060  |   F020   |         600m         |          2000          |
+|   3000   |  0090  |   F030   |                      |          3000          |
+|   3900   |  0120  |          |                      |                        |
+|   4000   |        |   F040   |                      |          4000          |
+|   9800   |  0300  |          |                      |                        |
+|  10000   |        |   F100   |                      |                        |
+|  10800   |  0330  |          |                      |                        |
+
++ ***Altitude*** is in feet.
+  + 0-3 have special meanings noted above and will be fixed in menu, so please make sure they are placed at the top of TSV file. 0, 1, 2 are also used by EuroScope internally. 3 is used to open popup edit.
+  + The menu will depict in reverse order of TSV, unrelated to altitude. The higher lines in TSV will go lower in menu.
++ ***Metric***, ***Imperial*** - at least one should contain value.
++ ***Metric (Alternative)***, ***Imperial (Alternative)*** - optional.
+
+> [!NOTE]
+> Enter **`.MTEP MA RESET`** to update definitions in `MetricAltitudeTXT:filename`.
+
+## Schematic
+
++ ***Metric/Imperial*** column will be used according to aircraft's altitude unit setting. Altitudes are ignored if the corresponding cell for the given unit is blank.
++ Alternative columns will override items below transition level, except NONE, VA, ILS and popup edit (0-3).
++ CFL/RFL popup edits are not affected by this module.

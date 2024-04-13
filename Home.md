@@ -3,7 +3,7 @@ Welcome to the MTEPlugin wiki!
 > [!WARNING]
 > This wiki is still under construction and for the coming version 3.4 only. Please do NOT use for now.
 
-This wiki is divided into different tag items categories. Use the menu on the right to navigate.
+This wiki is divided into different tag items categories. Use the **Table of Contents** on the right to navigate.
 
 ## Formatting cues
 

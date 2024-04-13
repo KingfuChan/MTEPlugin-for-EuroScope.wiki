@@ -2,10 +2,15 @@
 
 * [Home](Home)
 * [Altitudes](Altitudes)
+  * [MA - Customizable Altitude Menu](Customizable-Altitude-Menu)
+  * [TL - Transition Level](Transition-Level)
 * [Ground Speed](Ground-Speed)
 * [Vertical Speed](Vertical-Speed)
 * [Units](Units)
-* MTEP Modules
-  * [Transition Level](Transition-Level)
+* [Indicators](Indicators)
+* Other Modules
+  * [TR - Tracked Recorder](Tracked-Recorder)
+  * [RC - Route Checker](Route-Checker)
+  * [DS - Departure Sequence](Departure-Sequence)
 * Plugin Settings File
 * Other Command Line Functions

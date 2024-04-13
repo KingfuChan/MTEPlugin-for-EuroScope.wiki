@@ -3,23 +3,23 @@
 A TSV (tab-separated-value) file is required for customization.
 
 > [!IMPORTANT]
-> TSV files don't contain the header below.
+> TSV file doesn't contain a header.
 >
 > Empty cells are accepted.
 
-| Altitude | Metric | Imperial | Metric (Alternative) | Imperial (Alternative) |
-| :------: | :----: | :------: | :------------------: | :--------------------: |
-|    0     |  ----  |   ----   |                      |                        |
-|    2     |   VA   |    VA    |                      |                        |
-|    1     |  ILS   |   ILS    |                      |                        |
-|    3     |  [  ]  |    []    |                      |                        |
-|   2000   |  0060  |   F020   |         600m         |          2000          |
-|   3000   |  0090  |   F030   |                      |          3000          |
-|   3900   |  0120  |          |                      |                        |
-|   4000   |        |   F040   |                      |          4000          |
-|   9800   |  0300  |          |                      |                        |
-|  10000   |        |   F100   |                      |                        |
-|  10800   |  0330  |          |                      |                        |
+| ***Altitude*** | ***Metric*** | ***Imperial*** | ***Metric (Alternative)*** | ***Imperial (Alternative)*** |
+| :------------: | :----------: | :------------: | :------------------------: | :--------------------------: |
+|       0        |     ----     |      ----      |                            |                              |
+|       2        |      VA      |       VA       |                            |                              |
+|       1        |     ILS      |      ILS       |                            |                              |
+|       3        |     [  ]     |       []       |                            |                              |
+|      2000      |     0060     |      F020      |            600m            |             2000             |
+|      3000      |     0090     |      F030      |                            |             3000             |
+|      3900      |     0120     |                |                            |                              |
+|      4000      |              |      F040      |                            |             4000             |
+|      9800      |     0300     |                |                            |                              |
+|     10000      |              |      F100      |                            |                              |
+|     10800      |     0330     |                |                            |                              |
 
 + ***Altitude*** is in feet.
   + 0-3 have special meanings noted above and will be fixed in menu, so please make sure they are placed at the top of TSV file. 0, 1, 2 are also used by EuroScope internally. 3 is used to open popup edit.

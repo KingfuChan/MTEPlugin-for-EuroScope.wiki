@@ -7,13 +7,13 @@ A CSV file is required for the customization, in the format below.
 > [!IMPORTANT]
 > CSV files with incorrect column names or not in the given order, will not be loaded. It's possible to cause unpredicted issues if any cell doesn't follow the rules.
 
-| Ident | TransLevel | Elevation | IsQFE | Range |               Boundary               |
-| :---: | :--------: | :-------: | :---: | :---: | :----------------------------------: |
-| ZGSZ  |    S33     |    13     |   0   |       | 112.7/21.0 112.5/21.9 112.5/22.2 ... |
-| ZPLJ  |    S66     |   7359    |   0   |  50   |                                      |
-| ZGNN  |    S36     |    420    |   1   |       | 109.1/23.1 109.1/22.5 108.6/22.0 ... |
-| ZSWH  |            |    148    |   1   |  50   |                                      |
-| VHHH  |    F110    |    28     |   0   |       | 113.6/22.2 113.8/22.4 114.2/22.6 ... |
+| ***Ident*** | ***TransLevel*** | ***Elevation*** | ***IsQFE*** | ***Range*** |            ***Boundary***            |
+| :---------: | :--------------: | :-------------: | :---------: | :---------: | :----------------------------------: |
+|    ZGSZ     |       S33        |       13        |      0      |             | 112.7/21.0 112.5/21.9 112.5/22.2 ... |
+|    ZPLJ     |       S66        |      7359       |      0      |     50      |                                      |
+|    ZGNN     |       S36        |       420       |      1      |             | 109.1/23.1 109.1/22.5 108.6/22.0 ... |
+|    ZSWH     |                  |       148       |      1      |     50      |                                      |
+|    VHHH     |       F110       |       28        |      0      |             | 113.6/22.2 113.8/22.4 114.2/22.6 ... |
 
 + ***Ident*** is the ICAO identification for a single airport.
   + Use an asteroid **(\*)** for all undefined airports within sector file. Only ***TransLevel*** and ***Range*** in this line will be used.

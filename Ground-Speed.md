@@ -2,10 +2,10 @@
 
 + **Ground speed** (including a duplicate) - shows 3-digit-KPH or 2-digit-KTS.
   + E.g., **080** for 800 KPH, **45** for 450 KTS.
-  + Unit is configured by `GS/Knot:x`. 0 - KPH (default), 1 - KTS.
+  + Unit is configured by [*`GS/Knot:x`*](Plugin-Settings-File). 0 - KPH (default), 1 - KTS.
   + Toggle unit for specific tag, see [**TR**](#tag-item-functions).
-  + Source of GS is configured by `GS/ModeThreshold:x`. There are 2 sources available - reported by pilot client / real-time coordinate calculation. When the gap between is smaller than x, use reported GS, otherwise use calculated GS.
-  + Customize trailing trend mark by `GS/IncreaseMark:_`, `GS/StableMark:_`, `GS/DecreaseMark:_`. Only one character is allowed. When any of these mark is configured, `GS/TrendThreshold:x` will be used to determine the trend, by default 5 (KPH).
+  + Source of GS is configured by [*`GS/ModeThreshold:x`*](Plugin-Settings-File). There are 2 sources available - reported by pilot client / real-time coordinate calculation. When the gap between is smaller than x, use reported GS, otherwise use calculated GS.
+  + Customize trailing trend mark by [*`GS/IncreaseMark:_`, `GS/StableMark:_`, `GS/DecreaseMark:_`*](Plugin-Settings-File). Only one character is allowed. When any of these mark is configured, [*`GS/TrendThreshold:x`*](Plugin-Settings-File) will be used to determine the trend, by default 5 (KPH).
   + Shows **+++** when GS > 1994 KPH, or shows **++** when GS > 994 KTS.
 + **Assigned speed bound (Topsky, +/-)** - shows a corresponding speed bound (**+**/**-**) assigned by Topsky.
 

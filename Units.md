@@ -2,18 +2,18 @@ For some tag item types and functions, altitude and speed unit can be configured
 
 ## Change global unit
 
-Altitude unit is globally configured by `ALT/Feet:x`, 0 - meters, 1 - feet.
+Altitude unit is globally configured by [*`ALT/Feet:x`*](Plugin-Settings-File), 0 - meters, 1 - feet.
 
-GS unit is globally configured by `GS/Knot:x`. 0 - KPH (default), 1 - KTS.
+GS unit is globally configured by [*`GS/Knot:x`*](Plugin-Settings-File). 0 - KPH (default), 1 - KTS.
 
-To change global unit, simply modify the above lines in plugin settings file, then enter **`.MTEP TR RESET`**.
+To change global unit, simply modify the above lines in plugin settings file, then enter [**`.MTEP TR RESET`**](Command-Line-Functions).
 
 Alternatively, enter:
 
-+ **`.MTEP TR F`**, to set global altitude unit to feet.
-+ **`.MTEP TR M`**, to set global altitude unit to meter.
-+ **`.MTEP TR K`**, to set global speed unit to KPH.
-+ **`.MTEP TR S`**, to set global speed unit to KTS.
++ [**`.MTEP TR F`**](Command-Line-Functions), to set global altitude unit to feet.
++ [**`.MTEP TR M`**](Command-Line-Functions), to set global altitude unit to meter.
++ [**`.MTEP TR K`**](Command-Line-Functions), to set global speed unit to KPH.
++ [**`.MTEP TR S`**](Command-Line-Functions), to set global speed unit to KTS.
 
 ## Change individual unit
 
@@ -25,5 +25,5 @@ Enter **`F`** or **`M`** (case-insensitive) in [CFL/RFL functions](Altitudes/#ta
 
 Hold ALT key down while calling any [CFL/RFL functions](Altitudes/#tag-item-functions) to temporarily switch altitude unit.
 
-+ Switch time is configured by `ALT/ToggleDura:x`, by default 5 (seconds). Only positive values are accepted, others will disable the function.
++ Switch time is configured by [*`ALT/ToggleDura:x`*](Plugin-Settings-File), by default 5 (seconds). Only positive values are accepted, others will disable the function.
 + Also functional for uncorrelated radar targets.

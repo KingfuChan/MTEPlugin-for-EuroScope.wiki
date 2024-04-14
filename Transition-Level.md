@@ -33,11 +33,11 @@ A CSV file is required for the customization, in the format below.
 
 ## Command Line Functions
 
-+ **`.MTEP TL RESET`** - resets TL and reads definitions in `TransLevelCSV:filename`.
-+ **`.MTEP ICAO TL S/Fxxx`** - sets the transition level for airport **ICAO**. Use the same altitude format as the csv.
-+ **`.MTEP ICAO QFE/QNH`** - sets QFE or QNH for the airport.
-+ **`.MTEP ICAO R xx`** - sets the range (in nautical miles) for the airport.
-+ **`.MTEP QFE 0/1/2`** - sets the behaviour of CFL changes when QFE is in use.
++ [**`.MTEP TL RESET`**](Command-Line-Functions) - resets TL and reads definitions in [*`TransLevelCSV:filename`*](Plugin-Settings-File).
++ [**`.MTEP ICAO TL S/Fxxx`**](Command-Line-Functions) - sets the transition level for airport **ICAO**. Use the same altitude format as the csv.
++ [**`.MTEP ICAO QFE/QNH`**](Command-Line-Functions) - sets QFE or QNH for the airport.
++ [**`.MTEP ICAO R xx`**](Command-Line-Functions) - sets the range (in nautical miles) for the airport.
++ [**`.MTEP QFE 0/1/2`**](Command-Line-Functions) - sets the behaviour of CFL changes when QFE is in use.
   + **`0`** QFE will not be amended;
   + **`1`** CFL changes made by MTEP functions (**Open CFL popup menu** and **Open CFL popup edit**) will be amended;
   + **`2`** all CFL changes will be amended.

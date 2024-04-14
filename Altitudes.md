@@ -26,7 +26,7 @@
 
 Substitute 0-9 with new mapping for **Actual altitude (m/ft)** below transition level.
 
-Configured by `CustomNumber0-9:`. Must be 10 ASCII characters to make it work.
+Configured by [*`CustomNumber0-9:`*](Plugin-Settings-File). Must be 10 ASCII characters to make it work.
 
 > [!TIP]
 > Use with custom font, e.g., number underscores.

@@ -5,12 +5,12 @@ This module is a simplified version of my [Departure-List-Sequencing-PlugIn](htt
 Tag item type **Departure status** provides a compound display for ground status by adding clearance received flag (**CLRD**) to native EuroScope **Ground status** item type (**STUP, PUSH, TAXI, DEPA** depending on Euroscope version).
 
 + **CLRD** is shown when clearance received flag is set and no ground status.
-+ In the color of [`Color/DSNotCleared`](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*, when there is a ground status but clearanced received flag hasn't been set.
++ In the color of [*`Color/DSNotCleared`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*, when there is a ground status but clearanced received flag hasn't been set.
 
 Tag item type **Departure sequence** shows:
 
 + **two digits number 01-99** - the sequence of the flight.
-+ **--** - indicating a reconnected flight, in the color of [`Color/DSRestore`](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*.
++ **--** - indicating a reconnected flight, in the color of [*`Color/DSRestore`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*.
 
 ## Tag Item Function
 
@@ -41,4 +41,4 @@ There are 2 ways to re-activate reconnected flights and restoring previous seque
 
 ## Command Line Function
 
-Command line function: **`.MTEP DS RESET`** resets all memories.
+Command line function: [**`.MTEP DS RESET`**](Command-Line-Functions) resets all memories.

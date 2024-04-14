@@ -7,10 +7,10 @@ This wiki is divided into different tag items categories. Use the **Table of Con
 
 ## Formatting cues
 
-+ **`Command line at the bottom of EuroScope, or popup edit entry`**
-  + E.g., **`.MTEP FR24 ICAO`**
-+ `Plugin settings file configuration`.
-  + E.g., `MTEPlugin:Color/RVSMIndicator:255:255:255`
++ [**`Command line at the bottom of EuroScope`**](Command-Line-Functions)
+  + E.g., [**`.MTEP FR24 ICAO`**](Command-Line-Functions)
++ [*`Plugin settings file configuration`*](Plugin-Settings-File)
+  + E.g., [*`MTEPlugin:Color/RVSMIndicator:255:255:255`*](Plugin-Settings-File)
 + *`EuroScope internal settings`*
   + E.g., *`Symbology Settings->Datablock->Information`*
 + **Tag item types / functions and their display**

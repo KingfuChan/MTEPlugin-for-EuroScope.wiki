@@ -23,7 +23,7 @@ The module will only be effective with a CSV file in the format below.
 + ***Remarks*** no need to explain.
 
 > [!NOTE]
-> Enter **`.MTEP RC RESET`** to reload data in `RteCheckerCSV:filename`.
+> Enter [**`.MTEP RC RESET`**](Command-Line-Functions) to reload data in [*`RteCheckerCSV:filename`*](Plugin-Settings-File).
 
 ## Tag Item Type
 
@@ -39,10 +39,10 @@ Tag item type **Route validity** shows:
 | **?**  | Not Found |       /        |
 
 + Blanks out when route checker is not configured or clearance received flag is set.
-+ Different colors are used to distinguish two methods. Default color implies text-comparison method (**Y/YL/?**). Color of [`Color/RouteUncertain`](Plugin-Settings-File) or `Symbology Settings->Datablock->Redundant` implies structurized-comparison method, in which case it could be inaccurate. Color of [`Color/RouteInvalid`](Plugin-Settings-File) or `Symbology Settings->Datablock->Information` implies invalid route (**X**) with both methods.
++ Different colors are used to distinguish two methods. Default color implies text-comparison method (**Y/YL/?**). Color of [*`Color/RouteUncertain`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Redundant` implies structurized-comparison method, in which case it could be inaccurate. Color of [*`Color/RouteInvalid`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information` implies invalid route (**X**) with both methods.
 
 ## Functions
 
 Tag item function **Show route checker info**: Displays an *`MTEP-Route`* message in chat list and shows route information for current DEP-ARR if seleted flight plan is invalid.
 
-Command line function: **`.MTEP RC DDDD AAAA`** will display the valid routes from **`DDDD`** to **`AAAA`** and copy to clipboard.
+Command line function: [**`.MTEP RC DDDD AAAA`**](Command-Line-Functions) will display the valid routes from **`DDDD`** to **`AAAA`** and copy to clipboard.

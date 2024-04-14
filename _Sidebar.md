@@ -13,4 +13,4 @@
   * [RC - Route Checker](Route-Checker)
   * [DS - Departure Sequence](Departure-Sequence)
 * [Plugin Settings File](Plugin-Settings-File)
-* [Command Line Functions](Comman Line Functions)
+* [Command Line Functions](Command-Line-Functions)

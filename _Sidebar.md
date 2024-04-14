@@ -12,5 +12,5 @@
   * [TR - Tracked Recorder](Tracked-Recorder)
   * [RC - Route Checker](Route-Checker)
   * [DS - Departure Sequence](Departure-Sequence)
-* Plugin Settings File
-* Other Command Line Functions
+* [Plugin Settings File](Plugin-Settings-File)
+* [Command Line Functions](Comman Line Functions)

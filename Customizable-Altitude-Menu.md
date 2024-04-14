@@ -28,7 +28,7 @@ A TSV (tab-separated-value) file is required for customization.
 + ***Metric (Alternative)***, ***Imperial (Alternative)*** - optional.
 
 > [!NOTE]
-> Enter **`.MTEP MA RESET`** to update definitions in `MetricAltitudeTXT:filename`.
+> Enter **`.MTEP MA RESET`** to reload definitions in `MetricAltitudeTXT:filename`.
 
 ## Schematic
 

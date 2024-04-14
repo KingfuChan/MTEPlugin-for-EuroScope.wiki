@@ -18,7 +18,7 @@ A CSV file is required for the customization, in the format below.
 + ***Ident*** is the ICAO identification for a single airport.
   + Use an asteroid **(\*)** for all undefined airports within sector file. Only ***TransLevel*** and ***Range*** in this line will be used.
   + Blank out this field to denote default transition level when no matching airport is found for radar targets. Only ***TransLevel*** in this line will be used.
-+ ***TransLevel*** only accepts Sxxx or Fxxx. E.g. S33 for 3300m, S60 for 6000m, F110 for FL110/11000ft. For a given airport with this field blanked, the module will instead use EuroScope native setting, *`General Settings (inside file) -> m_TransitionAltitude`*.
++ ***TransLevel*** only accepts Sxxx or Fxxx. E.g., S33 for 3300m, S60 for 6000m, F110 for FL110/11000ft. For a given airport with this field blanked, the module will instead use EuroScope native setting, *`General Settings (inside file) -> m_TransitionAltitude`*.
 + ***Elevation*** is the airport elevation in feet. This will be redundant if QFE is not in use.
 + ***IsQFE*** denotes whether QFE is in use. Use 0 (by default) for QNH.
 + ***Range*** (in nautical miles) is used to set a range for QNH/QFE lateral boundary. If the value is greater than 0, the following ***Boundary*** entry will be ignored.
@@ -41,7 +41,7 @@ A CSV file is required for the customization, in the format below.
   + **`0`** QFE will not be amended;
   + **`1`** CFL changes made by MTEP functions (**Open CFL popup menu** and **Open CFL popup edit**) will be amended;
   + **`2`** all CFL changes will be amended.
-  + This feature will automatically convert elevation (QFE) to altitude (QNH), by adding the elevation of airport to EuroScope internal cleared altitude. This helps eliminate CLAM warnings for airports at higher altitudes, but will cause discrepancy between **Cleared flight level (m/FL)** and all other native item types (e.g. Matias).
+  + This feature will automatically convert elevation (QFE) to altitude (QNH), by adding the elevation of airport to EuroScope internal cleared altitude. This helps eliminate CLAM warnings for airports at higher altitudes, but will cause discrepancy between **Cleared flight level (m/FL)** and all other native item types (e.g., Matias).
 
 > [!NOTE]
 > All customizations for single airport through command line functions won't be saved to the csv file.

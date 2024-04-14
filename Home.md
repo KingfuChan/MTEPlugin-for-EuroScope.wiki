@@ -15,6 +15,9 @@ This wiki is divided into different tag items categories. Use the **Table of Con
   + E.g., *`Symbology Settings->Datablock->Information`*
 + **Tag item types / functions and their display**
 
+> [!IMPORTANT]
+> All **`Command line`** are case-insensitive, but all `Plugin settings file configuration` are case-sensitive.
+
 ## Glossary
 
 + General

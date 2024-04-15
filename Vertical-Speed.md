@@ -1,4 +1,3 @@
-
 ## Tag Item Types
 
 + **Vertical speed (FPM)** (including a duplicate) - vertical speed in 4-digit feet-per-minute.
@@ -12,3 +11,8 @@
 ## Tag Item Functions
 
 + **Toggle vertical speed display** - shows or hides **Vertical speed (FPM)**.
+
+> [!NOTE]
+> Display status of VS is stored in [TR](Tracked-Recorder).
+>
+> To change global VS display status (auto/hide/show), use [command line function](Tracked-Recorder#command-line-functions).

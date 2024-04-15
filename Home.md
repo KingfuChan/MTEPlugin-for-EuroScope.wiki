@@ -7,8 +7,8 @@ This wiki is divided into different tag items categories. Use the **Table of Con
 
 ## Formatting cues
 
-+ [**`Command line at the bottom of EuroScope`**](Command-Line-Functions)
-  + E.g., [**`.MTEP FR24 ICAO`**](Command-Line-Functions)
++ [**`Command line to enter at the bottom of EuroScope`**](Command-Line-Functions)
+  + E.g., [**`.MTEP TR RESET`**](Command-Line-Functions)
 + [*`Plugin settings file configuration`*](Plugin-Settings-File)
   + E.g., [*`MTEPlugin:Color/RVSMIndicator:255:255:255`*](Plugin-Settings-File)
 + *`EuroScope internal settings`*
@@ -16,7 +16,7 @@ This wiki is divided into different tag items categories. Use the **Table of Con
 + **Tag item types / functions and their display**
 
 > [!IMPORTANT]
-> All **`Command line`** are case-insensitive, but all `Plugin settings file configuration` are case-sensitive.
+> All [**`Command line`**](Command-Line-Functions) are case-insensitive, but all [*`Plugin settings file configuration`*](Plugin-Settings-File) are case-sensitive.
 
 ## Glossary
 
@@ -24,8 +24,10 @@ This wiki is divided into different tag items categories. Use the **Table of Con
   + ES - EuroScope
   + GS - Ground Speed
   + VS - Vertical Speed
-  + TL/TA - Transition Level/Altitude
   + SC - Similar Callsign
+  + RT - Radar Track = Radar Target
+  + FP - Flight Plan
+  + TL/TA - Transition Level/Altitude
   + MCL/AFL - Mode C Level = Actual Flight Level
   + RFL/CFL - Requested / Cleared Flight Level
   + KPH/KTS - Kilometer-Per-Hour / Knots

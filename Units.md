@@ -1,5 +1,7 @@
 For some tag item types and functions, altitude and speed unit can be configured or toggled.
 
+All unit settings are achieved via [TR](Tracked-Recorder).
+
 ## Change global unit
 
 Altitude unit is globally configured by [*`ALT/Feet:x`*](Plugin-Settings-File), 0 - meters, 1 - feet.
@@ -14,6 +16,9 @@ Alternatively, enter:
 + [**`.MTEP TR M`**](Command-Line-Functions), to set global altitude unit to meter.
 + [**`.MTEP TR K`**](Command-Line-Functions), to set global speed unit to KPH.
 + [**`.MTEP TR S`**](Command-Line-Functions), to set global speed unit to KTS.
+
+> [!NOTE]
+> These commands will clear all individual unit setting and VS display setting.
 
 ## Change individual unit
 

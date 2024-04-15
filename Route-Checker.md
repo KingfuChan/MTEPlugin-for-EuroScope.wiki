@@ -43,6 +43,6 @@ Tag item type **Route validity** shows:
 
 ## Functions
 
-Tag item function **Show route checker info**: Displays an *`MTEP-Route`* message in chat list and shows route information for current DEP-ARR if seleted flight plan is invalid.
+Tag item function **Show route checker info**: Displays an *MTEP-Route* message in chat list and shows route information for current DEP-ARR if seleted flight plan is invalid.
 
 Command line function: [**`.MTEP RC DDDD AAAA`**](Command-Line-Functions) will display the valid routes from **`DDDD`** to **`AAAA`** and copy to clipboard.

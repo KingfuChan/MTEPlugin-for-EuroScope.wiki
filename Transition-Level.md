@@ -30,6 +30,8 @@ A CSV file is required for the customization, in the format below.
 > If an aircraft is outside of all lateral boundaries/radius, **Actual altitude (m/ft)** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude.
 >
 > When using QFE, **Actual altitude (m/ft)** and **Cleared flight level (m/FL)** will show in parentheses "**()**", meanwhile [custom number mapping](Altitudes/#custom-number-map) won't apply.
+>
+> Add a picture here
 
 ## Command Line Functions
 

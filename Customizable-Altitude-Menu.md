@@ -3,9 +3,7 @@
 A TSV (tab-separated-value) file is required for customization.
 
 > [!IMPORTANT]
-> TSV file doesn't contain a header.
->
-> Empty cells are accepted.
+> TSV file doesn't contain a header. Empty cells are accepted.
 
 | ***Altitude*** | ***Metric*** | ***Imperial*** | ***Metric (Alternative)*** | ***Imperial (Alternative)*** |
 | :------------: | :----------: | :------------: | :------------------------: | :--------------------------: |

@@ -24,8 +24,6 @@ Alternatively, enter:
 
 Tag item function **Open unit settings popup menu** - sets ALT/GS units, toggles VS display individually.
 
----
-
 Enter **`F`** or **`M`** (case-insensitive) in [CFL/RFL functions](Altitudes/#tag-item-functions) to change altitude unit individually.
 
 Hold ALT key down while calling any [CFL/RFL functions](Altitudes/#tag-item-functions) to temporarily switch altitude unit.

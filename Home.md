@@ -31,6 +31,7 @@ This wiki is divided into different tag items categories. Use the **Table of Con
   + MCL/AFL - Mode C Level = Actual Flight Level
   + RFL/CFL - Requested / Cleared Flight Level
   + KPH/KTS - Kilometer-Per-Hour / Knots
+  + ASP - Assigned Speed
 + MTEP Specific
   + MA - Customizable Altitude Menu
   + TL - Transition Level (Module)

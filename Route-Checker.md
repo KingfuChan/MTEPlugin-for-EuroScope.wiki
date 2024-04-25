@@ -27,22 +27,24 @@ The module will only be effective with a CSV file in the format below.
 
 ## Tag Item Type
 
-Tag item type **Route validity** shows:
+Tag item type **Route validity** uses a letter and two colors to distinguish check result. Suggested measurements are listed in this table:
 
-|        |   Route   | Final Altitude |
-| :----- | :-------: | :------------: |
-| **Y**  |    Yes    |      Yes       |
-| **P**  |  Partial  |      Yes       |
-| **YL** |    Yes    |       No       |
-| **PL** |  Partial  |       No       |
-| **X**  |    No     |       /        |
-| **?**  | Not Found |       /        |
+| Symbol \ Color                 |        Default         | [*`Color/RCLevelInvalid`*](Plugin-Settings-File) |
+| :----------------------------- | :--------------------: | :----------------------------------------------: |
+| **Y** - Yes                    |       Issue DEL        |               Check cruising level               |
+| **S** - Yes (Structurized)     | Check route (SID/STAR) |              Check route and level               |
+| **P** - Partial (Structurized) |  Check route (whole)   |              Check route and level               |
+| **X** - No match               |   Suggest new route    |              (Level is not checked)              |
+| **?** - Not found in database  |           /            |                        /                         |
 
 + Blanks out when route checker is not configured or clearance received flag is set.
-+ Different colors are used to distinguish two methods. Default color implies text-comparison method (**Y/YL/?**). Color of [*`Color/RouteUncertain`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Redundant` implies structurized-comparison method, in which case it could be inaccurate. Color of [*`Color/RouteInvalid`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information` implies invalid route (**X**) with both methods.
++ When the color from [*`Color/RCLevelInvalid`*](Plugin-Settings-File) is not configured, it will be replaced with `Symbology Settings->Datablock->Information`.
 
 ## Functions
 
 Tag item function **Show route checker info**: Displays an *MTEP-Route* message in chat list and shows route information for current DEP-ARR if seleted flight plan is invalid.
+
+> [!NOTE]
+> It will also set flight strip annotation in column 1 row 2 (index=3). Other plugins may use this to acquire RC result.
 
 Command line function: [**`.MTEP RC DDDD AAAA`**](Command-Line-Functions) will display the valid routes from **`DDDD`** to **`AAAA`** and copy to clipboard.

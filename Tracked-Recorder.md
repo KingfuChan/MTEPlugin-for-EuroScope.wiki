@@ -2,12 +2,12 @@ This module stores data of radar tracks and flight plan assigned data.
 
 ## TR-Related Tag Item Types
 
-+ [**CFL**](Altitudes/#tag-item-types) - special color when CFL is not acknowledged after assignment.
++ [**CFL**](Altitudes#tag-item-types) - special color when CFL is not acknowledged after assignment.
   + In the color of [*`Color/CFLNotAckd`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Redundant`.
-  + Use any of the [CFL functions](Altitudes/#tag-item-functions) to acknowledge CFL.
-+ [**MCL/AFL, CFL, RFL**](Altitudes/#tag-item-types) - customizable altitude [unit](Units).
-+ [**GS (value), GS (value & trend)**](Ground-Speed/#tag-item-types) - customizable speed [unit](Units).
-+ [**VS (toggle)**](Vertical-Speed/#tag-item-types) - show/hide status is recorded in this module.
+  + Use any of the [CFL functions](Altitudes#tag-item-functions) to acknowledge CFL.
++ [**MCL/AFL, CFL, RFL**](Altitudes#tag-item-types) - customizable altitude [unit](Units).
++ [**GS (value), GS (value & trend)**](Ground-Speed#tag-item-types) - customizable speed [unit](Units).
++ [**VS (toggle)**](Vertical-Speed#tag-item-types) - show/hide status is recorded in this module.
 
 ## Standalone Tag Item Types
 
@@ -29,8 +29,6 @@ This module stores data of radar tracks and flight plan assigned data.
   + Distinguishes Chinese/English crews, and ignores those text-only.
   + Read scratch pad to denote Chinese airlines speaking English. Format such as *EN /EN _ENG /en are recognized.
   + In the color of [*`Color/SimilarCallsign`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
-+ **Squawk DUPE flag** - squawk DUPE warning. Only considers aircrafts tracked by myself.
-  + In the color of [*`Color/SquawkDupe`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
 + **Reconnected indicator** - shows **r** if reconnected but not auto retracked. Works with **Restore assigned data**.
   + In the color of [*`Color/Reconnected`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
 
@@ -51,7 +49,7 @@ This module stores data of radar tracks and flight plan assigned data.
   + **`2`** auto retrack, notify through *MTEP-Recorder* message.
 + [**`.MTEP TR F/M`**](Command-Line-Functions) - sets global altitude unit to feet(**`F`**) or metric(**`M`**).
 + [**`.MTEP TR S/K`**](Command-Line-Functions) - sets global speed unit to KTS(**`S`**) or KPH(**`K`**).
-+ [**`.MTEP VS 0/1`**](Command-Line-Functions) - toggles [**VS (toggle)**](Vertical-Speed/#tag-item-types) globally to hide(**`0`** ) or show(**`1`**).
++ [**`.MTEP VS 0/1`**](Command-Line-Functions) - toggles [**VS (toggle)**](Vertical-Speed#tag-item-functions) globally to hide(**`0`** ) or show(**`1`**).
   + These will be saved to plugin settings.
 + [**`.MTEP TR RESET`**](Command-Line-Functions) - resets tracked recorder. Use this command if this module is not working properly.
   + Clears all saved data for reconnected flights

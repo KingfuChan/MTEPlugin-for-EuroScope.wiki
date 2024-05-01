@@ -41,7 +41,7 @@ This module stores data of radar tracks and flight plan assigned data.
 + **Open similar callsign list** - shows a list of all callsigns that are similar to the current one.
   + Selecting one will toggle native **`.find ASEL`** command.
 + **Restore assigned data** - restore previously assigned data for reconnected flights and start tracking.
-  + Assigned data includes: communication type, squawk, heading/DCT point, cleared altitude, final altitude, speed/Mach, rate, scratch pad, flight strip annotations.
+  + Assigned data includes: communication type, squawk, heading/DCT point, CFL, RFL, speed/Mach, rate, scratch pad, flight strip annotations.
 
 ## Command Line Functions
 

@@ -15,4 +15,4 @@
 > [!NOTE]
 > Display status of VS is stored in [TR](Tracked-Recorder).
 >
-> To change global VS display status (auto/hide/show), use [command line function](Tracked-Recorder#command-line-functions).
+> To change global VS display status (hide or show), use [command line function](Tracked-Recorder#command-line-functions).

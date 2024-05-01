@@ -27,9 +27,9 @@ A CSV file is required for the customization, in the format below.
 > [!NOTE]
 > It's recommended to fill in either ***Range*** or ***Boundary***.
 >
-> If an aircraft is outside of all lateral boundaries/radius, **Actual altitude (m/ft)** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude.
+> If an aircraft is outside of all lateral boundaries/radius, **MCL/AFL** will show in QNE unless denoted in blanked-out ***Ident*** or set through EuroScope internal transition altitude.
 >
-> When using QFE, **Actual altitude (m/ft)** and **Cleared flight level (m/FL)** will show in parentheses "**()**", meanwhile [custom number mapping](Altitudes/#custom-number-map) won't apply.
+> When using QFE, **MCL/AFL** and **CFL** will show in parentheses "**()**", meanwhile [custom number mapping](Altitudes/#custom-number-map) won't apply.
 >
 > Add a picture here
 
@@ -43,7 +43,7 @@ A CSV file is required for the customization, in the format below.
   + **`0`** QFE will not be amended;
   + **`1`** CFL changes made by MTEP functions (**Open CFL popup menu** and **Open CFL popup edit**) will be amended;
   + **`2`** all CFL changes will be amended.
-  + This feature will automatically convert elevation (QFE) to altitude (QNH), by adding the elevation of airport to EuroScope internal cleared altitude. This helps eliminate CLAM warnings for airports at higher altitudes, but will cause discrepancy between **Cleared flight level (m/FL)** and all other native item types (e.g., Matias).
+  + This feature will automatically convert elevation (QFE) to altitude (QNH), by adding the elevation of airport to EuroScope internal cleared altitude. This helps eliminate CLAM warnings for airports at higher altitudes, but will cause discrepancy between **CFL** and all other native item types (e.g., Matias).
 
 > [!NOTE]
 > All customizations for single airport through command line functions won't be saved to the csv file.

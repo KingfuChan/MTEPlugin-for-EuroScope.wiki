@@ -24,7 +24,8 @@ See [TR](Tracked-Recorder#standalone-tag-item-types) for detailed explanation of
   + In the color of [*`Color/CLAM`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
   + Replace default **CL** with [*`Flag/CLAM`*](Plugin-Settings-File).
 
-> [!NOTE] CLAM Schematic
+> [!NOTE]
+> CLAM Schematic
 >
 > + CFL is not set to approach (ILS/VA), and is greater than 200ft.
 > + MCL/AFL is not within CFL±200ft range.

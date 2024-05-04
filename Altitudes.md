@@ -21,6 +21,11 @@
   + RFL popup edit supports: **`xxx`** for metric, **`Fxxx`** for FLxxx. Enter **`0`** to reset RFL to the final altitude in flight plan.
 + **Acknowledge CFL, open Topsky CFL menu** - acknowledge CFL if not yet acknowledged (see [TR](Tracked-Recorder#tr-related-tag-item-types)), otherwise opens Topsky CFL Menu.
 
+> [!TIP]
+> Opening Topsky CFL menu requires permission to draw on display types. Go to *`Plug-ins settings->Allow to draw on types`* and add ALL display types.
+>
+> ![allow_draw](images/allow_draw.jpg)
+
 ## Custom Number Map
 
 Substitute 0-9 with new mapping for **MCL/AFL** below transition level.

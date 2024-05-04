@@ -19,7 +19,11 @@ Tag item function **Set departure status** is used to set clearance received fla
 + Sets clearance received flag when it isn't.
 + Opens ground status popup list when clearance received flag is set.
 + Setting **NSTS** will reset clearance received flag if no ground status is present.
-+ This function requires permission to draw on display types. Go to *`Plug-ins settings->Allow to draw on types`* and add ALL display types.
+
+> [!TIP]
+> This function requires permission to draw on display types. Go to *`Plug-ins settings->Allow to draw on types`* and add ALL display types.
+>
+> ![allow_draw](images/allow_draw.jpg)
 
 Tag item function **Set departure sequence** is used to:
 

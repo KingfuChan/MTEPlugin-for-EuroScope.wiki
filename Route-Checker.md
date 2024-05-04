@@ -27,7 +27,7 @@ The module will only be effective with a CSV file in the format below.
 
 ## Tag Item Type
 
-Tag item type **Route validity** uses a letter and two colors to distinguish check result. Suggested measurements are listed in this table:
+Tag item type **Route validity** uses one letter and two colors to distinguish check result. Suggested measurements are listed in this table:
 
 | Symbol \ Color                 |        Default         | [*`Color/RCLevelInvalid`*](Plugin-Settings-File) |
 | :----------------------------- | :--------------------: | :----------------------------------------------: |
@@ -39,12 +39,15 @@ Tag item type **Route validity** uses a letter and two colors to distinguish che
 
 + Blanks out when route checker is not configured or clearance received flag is set.
 + When the color from [*`Color/RCLevelInvalid`*](Plugin-Settings-File) is not configured, it will be replaced with `Symbology Settings->Datablock->Information`.
++ If an RC flight strip annotation (see below) is detected, this item will use the value from flight strip. If the strip is amended by other controller, this item will append **\*** at the end.
 
 ## Functions
 
 Tag item function **Show route checker info**: Displays an *MTEP-Route* message in chat list and shows route information for current DEP-ARR if seleted flight plan is invalid.
 
+Tag item function **Amend route checker to strip**: Amends flight strip annotation (column 1, row 2, index=3) with latest RC result. Other plugin may use this field to acquire RC result.
+
 > [!NOTE]
-> It will also set flight strip annotation in column 1 row 2 (index=3). Other plugins may use this to acquire RC result.
+> Flight strip annotations aren't broadcast globally. Only when strip is pushed, the content will go to the next controller.
 
 Command line function: [**`.MTEP RC DDDD AAAA`**](Command-Line-Functions) will display the valid routes from **`DDDD`** to **`AAAA`** and copy to clipboard.

@@ -34,7 +34,7 @@ See [TR](Tracked-Recorder#standalone-tag-item-types) for detailed explanation of
 > + VS is not within threshold
 >   + The trend is not towards CFL.
 
-+ **Flag/RAM** - Route Adherence Monitoring, shows **RA**.
++ **RAM flag** - Route Adherence Monitoring, shows **RA**.
   + Currently uses ES native logic with an extra inhibit condition: when RT is within 30nm range of departure or arrival airport.
   + In the color of [*`Color/RAM`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
   + Replace default **RA** with [*`Flag/RAM`*](Plugin-Settings-File).
@@ -46,3 +46,5 @@ See [TR](Tracked-Recorder#standalone-tag-item-types) for detailed explanation of
   + In the color of [`Color/RVSMIndicator`](Plugin-Settings-File) if defined.
 + **Radar vector indicator** - shows **RV** for tracked aircraft with an assigned heading.
   + In the color of [`Color/RadarVector`](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
++ **RECAT-CN (H-B/C)** - wake turbulence re-categorization (RECAT-CN) for H(eavy) aircrafts. Only includes **-B -C**.
++ **RECAT-CN (LMCBJ)** - wake turbulence re-categorization (RECAT-CN) for all aircrafts. Includes **L M C B J**.

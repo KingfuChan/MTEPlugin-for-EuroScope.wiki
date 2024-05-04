@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [Home](Home)
+* [List of Tag Item Types and Functions](Item-List)
 * [Altitudes](Altitudes)
   * [MA - Customizable Altitude Menu](Customizable-Altitude-Menu)
   * [TL - Transition Level](Transition-Level)

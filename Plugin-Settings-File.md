@@ -1,13 +1,15 @@
-The following code contains all plugin settings file configurations.
+The following contains all plugin settings file configurations.
 
 ## Parameters
 
-The `;` at the end of each line comments acceptable values.
+The following parameters are plugin-default. The `;` denotes acceptable values.
 
 ```text
-MTEPlugin:TransLevelCSV:          ; file name
-MTEPlugin:RteCheckerCSV:          ; file name
-MTEPlugin:MetricAltitudeTXT:      ; file name
+; files
+MTEPlugin:TransLevelCSV: 
+MTEPlugin:RteCheckerCSV: 
+MTEPlugin:MetricAltitudeTXT: 
+; general
 MTEPlugin:CustomCursor:0          ; 0: off, 1: on
 MTEPlugin:AutoRetrack:0           ; 0: off, 1: silent, 2: notify
 MTEPlugin:AmendQFEinCFL:1         ; 0: off, 1: MTEP, 2: all
@@ -20,25 +22,28 @@ MTEPlugin:VS/Rounding:1           ; positive integer, FPM
 MTEPlugin:GS/Knot:0               ; 0: KPH, 1: KTS
 MTEPlugin:GS/ModeThreshold:0      ; integer, KTS
 MTEPlugin:GS/TrendThreshold:5     ; positive integer, KPH
-MTEPlugin:GS/IncreaseMark:        ; single character
-MTEPlugin:GS/StableMark:          ; single character
-MTEPlugin:GS/DecreaseMark:        ; single character
-MTEPlugin:Unit/Indicator1X:\0     ; single character or \0
-MTEPlugin:Unit/Indicator1O:#      ; single character or \0
-MTEPlugin:Unit/Indicator2X:       ; single character or \0
-MTEPlugin:Unit/Indicator2O:\0     ; single character or \0
 MTEPlugin:Flag/CoordinationAuto:1 ; 0: manual, 1: auto
-MTEPlugin:Flag/CoordinationX:\0   ; single character or \0
-MTEPlugin:Flag/CoordinationO:C    ; single character or \0
-MTEPlugin:Flag/Emergency:EM:RF:HJ ; 7700:7600:7500
-MTEPlugin:Flag/CLAM:CL            ; any string
-MTEPlugin:Flag/RAM:RA             ; any string
-MTEPlugin:Flag/DUPE:DU            ; any string
+; single character, space is not recognized
+MTEPlugin:GS/IncreaseMark: 
+MTEPlugin:GS/StableMark: 
+MTEPlugin:GS/DecreaseMark: 
+; single character or \0, space is recognized
+MTEPlugin:Unit/Indicator1X:\0
+MTEPlugin:Unit/Indicator1O:#
+MTEPlugin:Unit/Indicator2X: 
+MTEPlugin:Unit/Indicator2O:\0
+MTEPlugin:Flag/CoordinationX:\0
+MTEPlugin:Flag/CoordinationO:C
+; any string, space is not recognized
+MTEPlugin:Flag/Emergency:EM:RF:HJ
+MTEPlugin:Flag/CLAM:CL
+MTEPlugin:Flag/RAM:RA
+MTEPlugin:Flag/DUPE:DU
 ```
 
 ## Colors
 
-The following color definitions must be in format of  `RRR:GGG:BBB`, where 0 ≤ RRR/GGG/BBB ≤ 255.
+The following color definitions must be in the format of `RRR:GGG:BBB`, where 0 ≤ RRR/GGG/BBB ≤ 255.
 
 ```text
 MTEPlugin:Color/CFLNotAckd: 

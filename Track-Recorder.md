@@ -51,7 +51,7 @@ This module stores data of radar tracks and flight plan assigned data.
 + [**`.MTEP TR S/K`**](Command-Line-Functions) - sets global speed unit to KTS(**`S`**) or KPH(**`K`**).
 + [**`.MTEP VS 0/1`**](Command-Line-Functions) - toggles [**VS (toggle)**](Vertical-Speed#tag-item-functions) globally to hide(**`0`** ) or show(**`1`**).
   + These will be saved to plugin settings.
-+ [**`.MTEP TR RESET`**](Command-Line-Functions) - resets tracked recorder. Use this command if this module is not working properly.
++ [**`.MTEP TR RESET`**](Command-Line-Functions) - resets TR. Use this command if this module is not working properly.
   + Clears all saved data for reconnected flights
   + Clears all individually set altitude/speed units.
   + Reads relative setting from [plugin settings file](Plugin-Settings-File).

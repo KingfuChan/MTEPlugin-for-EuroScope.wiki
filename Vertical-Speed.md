@@ -13,6 +13,6 @@
 + **Toggle VS display** - shows or hides **Vertical speed (FPM)**.
 
 > [!NOTE]
-> Display status of VS is stored in [TR](Tracked-Recorder).
+> Display status of VS is stored in [TR](Track-Recorder).
 >
-> To change global VS display status (hide or show), use [command line function](Tracked-Recorder#command-line-functions).
+> To change global VS display status (hide or show), use [command line function](Track-Recorder#command-line-functions).

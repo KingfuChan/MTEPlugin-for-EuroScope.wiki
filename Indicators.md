@@ -2,7 +2,7 @@ This page shows all indicators including warnings and other flags altogether. Th
 
 ## TR-Dependent Indicators
 
-See [TR](Tracked-Recorder#standalone-tag-item-types) for detailed explanation of the following items.
+See [TR](Track-Recorder#standalone-tag-item-types) for detailed explanation of the following items.
 
 + **Unit indicator 1 (RFL)**
 + **Unit indicator 2 (PUS)**
@@ -11,7 +11,7 @@ See [TR](Tracked-Recorder#standalone-tag-item-types) for detailed explanation of
 + **Reconnected indicator**
 
 > [!NOTE]
-> Command line [**`.MTEP TR RESET`**](Tracked-Recorder#command-line-functions) will reset **Coordination flag** and **Reconnected indicator**.
+> Command line [**`.MTEP TR RESET`**](Track-Recorder#command-line-functions) will reset **Coordination flag** and **Reconnected indicator**.
 
 ## Independent Indicators
 
@@ -30,7 +30,7 @@ See [TR](Tracked-Recorder#standalone-tag-item-types) for detailed explanation of
 > + CFL is not set to approach (ILS/VA), and is greater than 200ft.
 > + MCL/AFL is not within CFL±200ft range.
 > + VS is within [threshold](Vertical-Speed#tag-item-types) (maintaining altitude):
->   + CFL has been issued for over 60 seconds. (Recorded by [TR](Tracked-Recorder))
+>   + CFL has been issued for over 60 seconds. (Recorded by [TR](Track-Recorder))
 > + VS is not within threshold
 >   + The trend is not towards CFL.
 

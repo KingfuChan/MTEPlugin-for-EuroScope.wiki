@@ -19,7 +19,7 @@
 + **Open CFL popup edit**, **Open RFL popup edit**.
   + CFL popup edit supports (standalone or in-menu): **`xxx`** for metric RVSM levels, **`Fxxx`** for FLxxx, **`550.`** for 550m, **`F4500.`** for 4500ft, etc. Enter **`0`** to clear CFL.
   + RFL popup edit supports: **`xxx`** for metric, **`Fxxx`** for FLxxx. Enter **`0`** to reset RFL to the final altitude in flight plan.
-+ **Acknowledge CFL, open Topsky CFL menu** - acknowledge CFL if not yet acknowledged (see [TR](Tracked-Recorder#tr-related-tag-item-types)), otherwise opens Topsky CFL Menu.
++ **Acknowledge CFL, open Topsky CFL menu** - acknowledge CFL if not yet acknowledged (see [TR](Track-Recorder#tr-related-tag-item-types)), otherwise opens Topsky CFL Menu.
 
 > [!TIP]
 > Opening Topsky CFL menu requires permission to draw on display types. Go to *`Plug-ins settings->Allow to draw on types`* and add ALL display types.

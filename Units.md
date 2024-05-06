@@ -1,6 +1,6 @@
 For some tag item types and functions, altitude and speed unit can be configured or toggled.
 
-All unit settings are achieved via [TR](Tracked-Recorder).
+All unit settings are achieved via [TR](Track-Recorder).
 
 ## Change global unit
 

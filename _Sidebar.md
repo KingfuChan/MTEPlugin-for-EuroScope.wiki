@@ -10,7 +10,7 @@
 * [Units](Units)
 * [Indicators](Indicators)
 * Other Modules
-  * [TR - Tracked Recorder](Tracked-Recorder)
+  * [TR - Track Recorder](Track-Recorder)
   * [RC - Route Checker](Route-Checker)
   * [DS - Departure Sequence](Departure-Sequence)
 * [Command Line Functions](Command-Line-Functions)

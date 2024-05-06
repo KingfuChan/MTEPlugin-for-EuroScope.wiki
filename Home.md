@@ -35,7 +35,7 @@ This wiki is divided into different categories. Use the **Table of Contents** on
 + MTEP Specific
   + MA - Customizable Altitude Menu
   + TL - Transition Level (Module)
-  + TR - Tracked Recorder
+  + TR - Track Recorder
   + RC - Route Checker
   + DS - Departure Sequence
 

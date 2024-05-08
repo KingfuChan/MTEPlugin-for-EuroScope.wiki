@@ -1,19 +1,23 @@
 The following contains all plugin settings file configurations.
 
+> [!TIP]
+> Feel free to copy-paste those codes into your settings file.
+
 ## Parameters
 
 The following parameters are plugin-default. The `;` denotes acceptable values.
+
+To apply changes withou quiting EuroScope, simply modify plugin settings file and load it through *`Settings file setup -> Plug-in settings`*. If it dosen't work, you may refer to [command line functions](Command-Line-Functions).
 
 ```text
 ; files
 MTEPlugin:TransLevelCSV: 
 MTEPlugin:RteCheckerCSV: 
 MTEPlugin:MetricAltitudeTXT: 
-; general
+; numeric & boolean
 MTEPlugin:CustomCursor:0          ; 0: off, 1: on
 MTEPlugin:AutoRetrack:0           ; 0: off, 1: silent, 2: notify
 MTEPlugin:AmendQFEinCFL:1         ; 0: off, 1: MTEP, 2: all
-MTEPlugin:CustomNumber0-9:        ; 10 characters
 MTEPlugin:ALT/Feet:0              ; 0: metric, 1: imperial
 MTEPlugin:ALT/ToggleDura:5        ; integer, seconds
 MTEPlugin:VS/Mode:0               ; 0: hide, 1: show
@@ -35,6 +39,7 @@ MTEPlugin:Unit/Indicator2O:\0
 MTEPlugin:Flag/CoordinationX:\0
 MTEPlugin:Flag/CoordinationO:C
 ; any string, space is not recognized
+MTEPlugin:CustomNumber0-9:        ; must be 10 characters
 MTEPlugin:Flag/Emergency:EM:RF:HJ
 MTEPlugin:Flag/CLAM:CL
 MTEPlugin:Flag/RAM:RA
@@ -49,8 +54,7 @@ The following color definitions must be in the format of `RRR:GGG:BBB`, where 0 
 MTEPlugin:Color/CFLNotAckd: 
 MTEPlugin:Color/SimilarCallsign: 
 MTEPlugin:Color/CoordFlag: 
-MTEPlugin:Color/RouteInvalid: 
-MTEPlugin:Color/RouteUncertain: 
+MTEPlugin:Color/RCLevelInvalid: 
 MTEPlugin:Color/SquawkDupe: 
 MTEPlugin:Color/DSRestore: 
 MTEPlugin:Color/DSNotCleared: 
@@ -60,4 +64,6 @@ MTEPlugin:Color/RVSMIndicator:
 MTEPlugin:Color/Squawk7700: 
 MTEPlugin:Color/Squawk7600: 
 MTEPlugin:Color/Squawk7500: 
+MTEPlugin:Color/CLAM: 
+MTEPlugin:Color/RAM: 
 ```

@@ -3,7 +3,7 @@ This module stores data of radar tracks and flight plan assigned data.
 ## TR-Related Tag Item Types
 
 + [**CFL**](Altitudes#tag-item-types) - special color when CFL is not acknowledged after assignment.
-  + In the color of [*`Color/CFLNotAckd`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Redundant`.
+  + In the color of [*`Color/CFLNotAckd`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Redundant`*.
   + Use any of the [CFL functions](Altitudes#tag-item-functions) to acknowledge CFL.
 + [**MCL/AFL, CFL, RFL**](Altitudes#tag-item-types) - customizable altitude [unit](Units).
 + [**GS (value), GS (value & trend)**](Ground-Speed#tag-item-types) - customizable speed [unit](Units).
@@ -24,13 +24,13 @@ This module stores data of radar tracks and flight plan assigned data.
   + When toggled on, shows **C** or configured in [*`Flag/CoordinationO`*](Plugin-Settings-File).
   + When toggled off, the item is empty, or as configured in [*`Flag/CoordinationX`*](Plugin-Settings-File).
   + Omitting or use *`\0`* will empty the item in given conditions.
-  + In the color of [*`Color/CoordFlag`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Redundant`.
+  + In the color of [*`Color/CoordFlag`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Redundant`*.
 + **Similar callsign indicator** - shows **SC** if similar callsigns in tracked flights are detected.
   + Distinguishes Chinese/English crews, and ignores those text-only.
   + Read scratch pad to denote Chinese airlines speaking English. Format such as *EN /EN _ENG /en are recognized.
-  + In the color of [*`Color/SimilarCallsign`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
+  + In the color of [*`Color/SimilarCallsign`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*.
 + **Reconnected indicator** - shows **r** if reconnected but not auto retracked. Works with **Restore assigned data**.
-  + In the color of [*`Color/Reconnected`*](Plugin-Settings-File) or `Symbology Settings->Datablock->Information`.
+  + In the color of [*`Color/Reconnected`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*.
 
 ## Tag Item Functions
 

@@ -38,7 +38,7 @@ Tag item type **Route validity** uses one letter and two colors to distinguish c
 | **?** - Not found in database  |           /            |                        /                         |
 
 + Blanks out when route checker is not configured or clearance received flag is set.
-+ When the color from [*`Color/RCLevelInvalid`*](Plugin-Settings-File) is not configured, it will be replaced with `Symbology Settings->Datablock->Information`.
++ When the color from [*`Color/RCLevelInvalid`*](Plugin-Settings-File) is not configured, it will be replaced with *`Symbology Settings->Datablock->Information`*.
 + If an RC flight strip annotation (see below) is detected, this item will use the value from flight strip. If the strip is amended by other controller, this item will append **\*** at the end.
 
 ## Functions

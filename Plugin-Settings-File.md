@@ -7,7 +7,7 @@ The following contains all plugin settings file configurations.
 
 The following parameters are plugin-default. The `;` denotes acceptable values.
 
-To apply changes withou quiting EuroScope, simply modify plugin settings file and load it through *`Settings file setup -> Plug-in settings`*. If it dosen't work, you may refer to [command line functions](Command-Line-Functions).
+To apply changes without quitting EuroScope, simply modify plugin settings file and load it through *`Settings file setup -> Plug-in settings`*. If it dosen't work, you may refer to [command line functions](Command-Line-Functions).
 
 ```text
 ; files

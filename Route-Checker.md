@@ -12,15 +12,15 @@ The module will only be effective with a CSV file in the format below.
 | ZBAA/ZBAD | ZSSS/ZSPD |    test    |  SE/SO/FE/FO  | S81/S89/S107/F350/F450 |     9800     | ELKUR .... SASAN |   test only   |
 
 + ***Dep, Arr*** can be a list delimited by "/".
-+ ***Name*** no need to explain.
++ ***Name*** (needless to explain).
 + ***EvenOdd*** should be a combination of SE(metric, even) SO(metric, odd) FE(imperial, even) FO(imperial, odd). No delimiter is required.
 + ***AltList*** means level restriction, which can also be a list delimited by "/".
   + Only exact altitudes will be valid. When ***AltList*** is not empty, ***EvenOdd*** will be ignored.
   + For metric altitudes, use Sxxx, e.g. S81 for 8100m, S107 for 10700m.
   + For imperial flight levels, use Fxxx, e.g. F350 for FL350.
 + ***MinAlt*** should be in feet. If the flight plan final altitude is lower than given value, it should be an invalid flight plan.
-+ ***Route*** is not necessarily the full route but can be partial. One DEP and ARR pair can have multiple routes with different restrictions.
-+ ***Remarks*** no need to explain.
++ ***Route*** is not necessarily the full route but can be partial. One DEP and ARR pair can have multiple routes with different restrictions. Omit any DCTs in routes or it will cause unexpected check result.
++ ***Remarks*** (needless to explain).
 
 > [!NOTE]
 > Enter [**`.MTEP RC RESET`**](Command-Line-Functions) to reload data in [*`RteCheckerCSV:filename`*](Plugin-Settings-File).

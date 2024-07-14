@@ -40,11 +40,15 @@ See [TR](Track-Recorder#standalone-tag-item-types) for detailed explanation of t
   + Replace default **RA** with [*`Flag/RAM`*](Plugin-Settings-File).
 + **Squawk DUPE flag** - shows **DU** when a duplicated squawk code is detected if either RT is correlated to FP.
   + In the color of [*`Color/SquawkDupe`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*.
-  + Replace the default **DU** with [*`Flag/DUPE`*](Plugin-Settings-File).
+  + Replace default **DU** with [*`Flag/DUPE`*](Plugin-Settings-File).
 + **RMK/STS indicator** - shows **\*** if RMK/ or STS/ is found in flight plan remarks.
-+ **RVSM indicator** - shows **V** for VFR flights, **A SPACE** if aircraft has RVSM capability, **X** if not.
-  + In the color of [*`Color/RVSMIndicator`*](Plugin-Settings-File) if defined.
++ **RVSM indicator** - shows **V** for VFR flights (*RvsmV*), **A SPACE** if aircraft has RVSM capability (*RvsmO*), otherwise **X** (*RvsmX*).
+  + In the color of [*`Color/RvsmV` `Color/RvsmO` `Color/RvsmX`*](Plugin-Settings-File) if defined.
+  + Replace default indicator with [*`Flag/RvsmV` `Flag/RvsmO` `Flag/RvsmX`*](Plugin-Settings-File).
 + **Radar vector indicator** - shows **RV** for tracked aircraft with an assigned heading.
   + In the color of [*`Color/RadarVector`*](Plugin-Settings-File) or *`Symbology Settings->Datablock->Information`*.
 + **RECAT-CN (H-B/C)** - wake turbulence re-categorization (RECAT-CN) for H(eavy) aircrafts. Only includes **-B -C**.
 + **RECAT-CN (LMCBJ)** - wake turbulence re-categorization (RECAT-CN) for all aircrafts. Includes **L M C B J**.
+
+> [!NOTE]
+> Due to a mysterious [bug](https://forum.vatsim.net/t/incorrect-faa-icao-equipment-code-conversion-phasing-out-faa-codes/5549) with flight planning, some aircrafts will show incorrect wake turbulence category. Suggested solution is to remove redundant aircraft information in flight plan dialog, preserving the ICAO designator only.

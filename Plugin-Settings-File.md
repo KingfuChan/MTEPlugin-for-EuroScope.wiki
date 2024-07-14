@@ -38,6 +38,9 @@ MTEPlugin:Unit/Indicator2X:
 MTEPlugin:Unit/Indicator2O:\0
 MTEPlugin:Flag/CoordinationX:\0
 MTEPlugin:Flag/CoordinationO:C
+MTEPlugin:Flag/RvsmO: 
+MTEPlugin:Flag/RvsmX:X
+MTEPlugin:Flag/RvsmV:V
 ; any string, space is not recognized
 MTEPlugin:CustomNumber0-9:        ; must be 10 characters
 MTEPlugin:Flag/Emergency:EM:RF:HJ
@@ -60,7 +63,9 @@ MTEPlugin:Color/DSRestore:
 MTEPlugin:Color/DSNotCleared: 
 MTEPlugin:Color/RadarVector: 
 MTEPlugin:Color/Reconnected: 
-MTEPlugin:Color/RVSMIndicator: 
+MTEPlugin:Color/RvsmO: 
+MTEPlugin:Color/RvsmX: 
+MTEPlugin:Color/RvsmV: 
 MTEPlugin:Color/Squawk7700: 
 MTEPlugin:Color/Squawk7600: 
 MTEPlugin:Color/Squawk7500: 

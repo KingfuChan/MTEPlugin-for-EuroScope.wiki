@@ -1,8 +1,5 @@
 Welcome to the MTEPlugin wiki!
 
-> [!WARNING]
-> This wiki is still under construction and for the coming version 4.0 only. Please do NOT use for now.
-
 This wiki is divided into different categories. Use the **Table of Contents** on the right to navigate.
 
 ## Formatting cues

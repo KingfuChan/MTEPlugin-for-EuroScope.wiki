@@ -4,6 +4,7 @@
   + Allows custom number mapping if below transition level. See [below](#custom-number-map).
   + Transition level and QFE settings can be customized. See [TL](Transition-Level).
 + **CFL** - includes ILS or VA. Also known as CFL. Will match value in the following order.
+  + Preserved for NONE/VA/ILS. Customizable through [MA](Customizable-Altitude-Menu).
   + 4-digit [Chinese metric RVSM levels](https://www.vatprc.net/rvsm), e.g., **0090** for 900m.
   + 3-digit flight levels, e.g., **320** for FL320.
   + Convert to 4-digit meters.

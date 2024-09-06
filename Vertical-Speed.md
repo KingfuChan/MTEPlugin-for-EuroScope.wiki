@@ -7,6 +7,7 @@
   + **VS (always)** - always shows VS.
 + **VS indicator** - indicator for climbing (**^**), descending (**|**) and level flight (**>**).
   + Threshold is also configured by [*`VS/Threshold`*](Plugin-Settings-File), by default 100 feet-per-minute.
+  + Customize indicators in [*`VS/LevelMark`*](Plugin-Settings-File).
 
 ## Tag Item Functions
 

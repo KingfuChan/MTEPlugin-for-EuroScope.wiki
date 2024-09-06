@@ -19,10 +19,12 @@ MTEPlugin:CustomCursor:0          ; 0: off, 1: on
 MTEPlugin:AutoRetrack:0           ; 0: off, 1: silent, 2: notify
 MTEPlugin:AmendQFEinCFL:1         ; 0: off, 1: MTEP, 2: all
 MTEPlugin:ALT/Feet:0              ; 0: metric, 1: imperial
+MTEPlugin:ALT/MAforCFL:1          ; 0: off, 1: on
 MTEPlugin:ALT/ToggleDura:5        ; integer, seconds
 MTEPlugin:VS/Mode:0               ; 0: hide, 1: show
 MTEPlugin:VS/Threshold:100        ; positive integer, FPM
 MTEPlugin:VS/Rounding:1           ; positive integer, FPM
+MTEPlugin:VS/LevelMark:^>|        ; 3 characters for climb-level-descend
 MTEPlugin:GS/Knot:0               ; 0: KPH, 1: KTS
 MTEPlugin:GS/ModeThreshold:0      ; integer, KTS
 MTEPlugin:GS/TrendThreshold:5     ; positive integer, KPH
